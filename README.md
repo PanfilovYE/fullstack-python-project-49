@@ -44,3 +44,11 @@ cd fullstack-python-project-49
 ## Демонстрация игры brain-calc
 
 (https://asciinema.org/a/KydRwldmTc1fqrIZ)
+
+## Демонстрация игры brain-calc
+
+[![asciicast](https://asciinema.org)](https://asciinema.org)
+
+## Демонстрация игры brain-gcd
+
+[![asciicast](https://asciinema.org/a/ВСТАВЬТЕ_СЮДА_КОД_ЗАПИСИ.svg)](https://asciinema.org/a/ВСТАВЬТЕ_СЮДА_КОД_ЗАПИСИ)
