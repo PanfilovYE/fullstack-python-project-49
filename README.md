@@ -39,4 +39,8 @@ cd fullstack-python-project-49
 
 ## Демонстрация игры brain-even
 
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/gSIcj6vmfg02Dmzm)
+(https://asciinema.org/a/gSIcj6vmfg02Dmzm)
+
+## Демонстрация игры brain-calc
+
+(https://asciinema.org/a/KydRwldmTc1fqrIZ)
