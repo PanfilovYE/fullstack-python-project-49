@@ -53,3 +53,7 @@ https://asciinema.org/a/wDx5vkiquwtbwKR8
 ## Демонстрация игры brain-progression
 
 https://asciinema.org/a/S4PnY2jP6AC8By8m
+
+## Демонстрация игры brain-progression
+
+[![asciicast](https://asciinema.org/a/S4PnY2jP6AC8By8m.svg)](https://asciinema.org/a/S4PnY2jP6AC8By8m)
