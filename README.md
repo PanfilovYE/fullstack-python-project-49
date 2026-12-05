@@ -49,3 +49,7 @@ https://asciinema.org/a/KydRwldmTc1fqrIZ
 ## Демонстрация игры brain-gcd
 
 https://asciinema.org/a/wDx5vkiquwtbwKR8
+
+## Демонстрация игры brain-progression
+
+[![asciicast](https://asciinema.org/a/S4PnY2jP6AC8By8m.svg)](https://asciinema.org/a/S4PnY2jP6AC8By8m)
