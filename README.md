@@ -57,3 +57,7 @@ https://asciinema.org/a/S4PnY2jP6AC8By8m
 ## Демонстрация игры brain-progression
 
 [![asciicast](https://asciinema.org/a/S4PnY2jP6AC8By8m.svg)](https://asciinema.org/a/S4PnY2jP6AC8By8m)
+
+## Демонстрация игры brain-prime
+
+[![asciicast](https://asciinema.org/a/3n4BOYib9OGmd1U6.svg)](https://asciinema.org/a/3n4BOYib9OGmd1U6)
