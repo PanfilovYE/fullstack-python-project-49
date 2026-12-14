@@ -2,6 +2,8 @@ import random
 
 RULES = 'What is the result of the expression?'
 OPERATIONS = ('+', '-', '*')
+MIN_NUMBER = 1
+MAX_NUMBER = 25
 
 
 def calculate(num1, num2, operator):
@@ -17,8 +19,8 @@ def calculate(num1, num2, operator):
 
 
 def generate_round():
-    num1 = random.randint(1, 25)
-    num2 = random.randint(1, 25)
+    num1 = random.randint(MIN_NUMBER, MAX_NUMBER)
+    num2 = random.randint(MIN_NUMBER, MAX_NUMBER)
     operator = random.choice(OPERATIONS)
     question = f'{num1} {operator} {num2}'
     correct_answer = str(calculate(num1, num2, operator))

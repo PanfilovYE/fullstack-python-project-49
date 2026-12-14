@@ -1,7 +1,7 @@
 [project]
 name = "brain-games"
 version = "0.1.0"
-description = "Add your description here"
+description = "Набор консольных игр для тренировки мозга: чётность, калькулятор, НОД, прогрессия, простое число"
 readme = "README.md"
 authors = [
     { name = "PanfilovYE", email = "yepanfilov@gmail.com" }

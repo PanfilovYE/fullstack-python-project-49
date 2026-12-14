@@ -1,6 +1,8 @@
 import random
 
 RULES = 'Answer "yes" if the number is even, otherwise answer "no".'
+MIN_NUMBER = 1
+MAX_NUMBER = 100
 
 
 def is_even(number):
@@ -8,7 +10,7 @@ def is_even(number):
 
 
 def generate_round():
-    number = random.randint(1, 100)
+    number = random.randint(MIN_NUMBER, MAX_NUMBER)
     question = str(number)
     correct_answer = 'yes' if is_even(number) else 'no'
     return question, correct_answer

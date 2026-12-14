@@ -2,6 +2,10 @@ import random
 
 RULES = 'What number is missing in the progression?'
 PROGRESSION_LENGTH = 10
+MIN_START = 1
+MAX_START = 50
+MIN_STEP = 1
+MAX_STEP = 10
 
 
 def generate_progression(start, step, length):
@@ -9,8 +13,8 @@ def generate_progression(start, step, length):
 
 
 def generate_round():
-    start = random.randint(1, 50)
-    step = random.randint(1, 10)
+    start = random.randint(MIN_START, MAX_START)
+    step = random.randint(MIN_STEP, MAX_STEP)
     progression = generate_progression(start, step, PROGRESSION_LENGTH)
 
     hidden_index = random.randint(0, PROGRESSION_LENGTH - 1)
